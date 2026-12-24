@@ -21,11 +21,3 @@
 <p>
   <a href="https://github.com/Bashame05/webhook-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=bashame05&amp;skin=blueprint-cad&amp;i=2&amp;r=webhook-engine&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=bashame05&amp;skin=blueprint-cad&amp;i=2&amp;r=webhook-engine&amp;mode=light" alt="webhook-engine" width="49%"></picture></a>&nbsp;<a href="https://github.com/Bashame05/stock-order-matching-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=bashame05&amp;skin=blueprint-cad&amp;i=3&amp;r=stock-order-matching-engine&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=bashame05&amp;skin=blueprint-cad&amp;i=3&amp;r=stock-order-matching-engine&amp;mode=light" alt="stock-order-matching-engine" width="49%"></picture></a>
 </p>
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=bashame05&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=bashame05&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
-</p>
-
-<p>
-  <a href="https://github.com/bashame05"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=bashame05&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=bashame05&amp;skin=blueprint-cad&amp;mode=light" alt="bashame05's contribution space shooter" width="100%"></picture></a>
-</p>
